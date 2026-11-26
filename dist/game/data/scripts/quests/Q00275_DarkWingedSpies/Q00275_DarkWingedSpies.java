@@ -81,7 +81,7 @@ public class Q00275_DarkWingedSpies extends Quest
 			{
 				case DARKWING_BAT:
 				{
-					if (giveItemRandomly(killer, npc, DARKWING_BAT_FANG, 1, MAX_BAT_FANG_COUNT, 1, true))
+					if (giveItemRandomly(killer, DARKWING_BAT_FANG, 1, MAX_BAT_FANG_COUNT, 1, true))
 					{
 						qs.setCond(2);
 					}
@@ -96,7 +96,7 @@ public class Q00275_DarkWingedSpies extends Quest
 				{
 					if ((count < 66) && hasQuestItems(killer, VARANGKAS_PARASITE))
 					{
-						if (giveItemRandomly(killer, npc, DARKWING_BAT_FANG, 5, MAX_BAT_FANG_COUNT, 1, true))
+						if (giveItemRandomly(killer, DARKWING_BAT_FANG, 5, MAX_BAT_FANG_COUNT, 1, true))
 						{
 							qs.setCond(2);
 						}

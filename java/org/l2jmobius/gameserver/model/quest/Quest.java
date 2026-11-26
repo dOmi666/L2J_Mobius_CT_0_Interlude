@@ -563,9 +563,6 @@ public class Quest extends AbstractScript implements IIdentifiable
 	public void notifyKill(Npc npc, Player killer, boolean isSummon)
 	{
 		String res = null;
-		final boolean champion = Config.CHAMPION_ENABLE && (npc != null) && npc.isChampion();
-		final boolean previousChampion = CHAMPION_KILL.get();
-		CHAMPION_KILL.set(champion);
 		try
 		{
 			res = onKill(npc, killer, isSummon);
@@ -574,10 +571,6 @@ public class Quest extends AbstractScript implements IIdentifiable
 		{
 			showError(killer, e);
 			return;
-		}
-		finally
-		{
-			CHAMPION_KILL.set(previousChampion);
 		}
 		showResult(killer, res);
 	}

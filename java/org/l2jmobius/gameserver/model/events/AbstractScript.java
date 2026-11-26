@@ -133,8 +133,6 @@ import org.l2jmobius.gameserver.util.MinionList;
 public abstract class AbstractScript extends ManagedScript
 {
 	public static final Logger LOGGER = Logger.getLogger(AbstractScript.class.getName());
-	/** True while a quest's onKill is being processed for a champion monster (set by Quest.notifyKill). */
-	protected static final ThreadLocal<Boolean> CHAMPION_KILL = ThreadLocal.withInitial(() -> Boolean.FALSE);
 	private final Map<ListenerRegisterType, Set<Integer>> _registeredIds = new ConcurrentHashMap<>();
 	private final Collection<AbstractEventListener> _listeners = ConcurrentHashMap.newKeySet();
 	
@@ -2327,15 +2325,7 @@ public abstract class AbstractScript extends ManagedScript
 		{
 			return;
 		}
-
-		// Champion monster kill (set by Quest.notifyKill): apply the champion rewards amount multiplier.
-		if (CHAMPION_KILL.get())
-		{
-			final boolean adena = (itemId == Inventory.ADENA_ID) || (itemId == Inventory.ANCIENT_ADENA_ID);
-			final long multiplied = (long) (count * (adena ? Config.CHAMPION_ADENAS_REWARDS_AMOUNT : Config.CHAMPION_REWARDS_AMOUNT));
-			count = (int) Math.max(1, Math.min(Integer.MAX_VALUE, multiplied));
-		}
-
+		
 		// Add items to player's inventory
 		final Item item = player.getInventory().addItem("Quest", itemId, count, player, player.getTarget());
 		if (item == null)

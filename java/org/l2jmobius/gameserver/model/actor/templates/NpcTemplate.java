@@ -1163,16 +1163,8 @@ public class NpcTemplate extends CreatureTemplate implements IIdentifiable
 			}
 			case SPOIL:
 			{
-				final boolean spoilChampion = Config.CHAMPION_ENABLE && victim.isChampion();
-				final boolean spoilAdena = dropItem.getItemId() == Inventory.ADENA_ID;
-				
 				// chance
 				double rateChance = Config.RATE_SPOIL_DROP_CHANCE_MULTIPLIER;
-				// champion chance
-				if (spoilChampion)
-				{
-					rateChance *= spoilAdena ? Config.CHAMPION_ADENAS_REWARDS_CHANCE : Config.CHAMPION_REWARDS_CHANCE;
-				}
 				// premium chance
 				if (Config.PREMIUM_SYSTEM_ENABLED && (killer.getActingPlayer() != null) && killer.getActingPlayer().hasPremiumStatus())
 				{
@@ -1184,11 +1176,6 @@ public class NpcTemplate extends CreatureTemplate implements IIdentifiable
 				{
 					// amount is calculated after chance returned success
 					double rateAmount = Config.RATE_SPOIL_DROP_AMOUNT_MULTIPLIER;
-					// champion amount
-					if (spoilChampion)
-					{
-						rateAmount *= spoilAdena ? Config.CHAMPION_ADENAS_REWARDS_AMOUNT : Config.CHAMPION_REWARDS_AMOUNT;
-					}
 					// premium amount
 					if (Config.PREMIUM_SYSTEM_ENABLED && (killer.getActingPlayer() != null) && killer.getActingPlayer().hasPremiumStatus())
 					{

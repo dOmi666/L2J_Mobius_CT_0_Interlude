@@ -679,7 +679,7 @@ public class Q00503_PursuitOfClanAmbition extends Quest
 					final int item3 = element[6];
 					if (item1 != 0)
 					{
-						giveItemRandomly(st.getPlayer(), npc, item1, 1, maxCount, chance / 1000000d, true);
+						giveItemRandomly(st.getPlayer(), item1, 1, maxCount, chance / 1000000d, true);
 					}
 					else
 					{
@@ -697,11 +697,11 @@ public class Q00503_PursuitOfClanAmbition extends Quest
 					{
 						if (getRandom(4) == 0)
 						{
-							giveItemRandomly(st.getPlayer(), npc, item2, 1, maxCount, chance / 1000000d, true);
+							giveItemRandomly(st.getPlayer(), item2, 1, maxCount, chance / 1000000d, true);
 						}
 						else
 						{
-							giveItemRandomly(st.getPlayer(), npc, item3, 1, maxCount, chance / 1000000d, true);
+							giveItemRandomly(st.getPlayer(), item3, 1, maxCount, chance / 1000000d, true);
 						}
 					}
 				}
