@@ -109,13 +109,13 @@ public class Q00276_TotemOfTheHestui extends Quest
 					}
 					if (chance3)
 					{
-						giveItemRandomly(killer, KASHA_PARASITE, 1, 0, 1, true);
+						giveItemRandomly(killer, npc, KASHA_PARASITE, 1, 0, 1, true);
 					}
 					break;
 				}
 				case KASHA_BEAR_TOTEM:
 				{
-					if (giveItemRandomly(killer, KASHA_CRYSTAL, 1, 1, 1, true))
+					if (giveItemRandomly(killer, npc, KASHA_CRYSTAL, 1, 1, 1, true))
 					{
 						qs.setCond(2);
 					}

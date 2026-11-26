@@ -93,7 +93,7 @@ public class Q00264_KeenClaws extends Quest
 			{
 				if (random < drop.getCount())
 				{
-					if (giveItemRandomly(killer, WOLF_CLAW, drop.getId(), WOLF_CLAW_COUNT, 1, true))
+					if (giveItemRandomly(killer, npc, WOLF_CLAW, drop.getId(), WOLF_CLAW_COUNT, 1, true))
 					{
 						qs.setCond(2);
 					}
