@@ -103,7 +103,7 @@ public class Q00106_ForgottenTruth extends Quest
 	public String onKill(Npc npc, Player killer, boolean isSummon)
 	{
 		final QuestState qs = getQuestState(killer, false);
-		if ((qs != null) && qs.isCond(2) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, killer, true) && (getRandom(100) < 20) && hasQuestItems(killer, ONYX_TALISMAN2))
+		if ((qs != null) && qs.isCond(2) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, killer, true) && (getChampionRandom(npc, 100) < 20) && hasQuestItems(killer, ONYX_TALISMAN2))
 		{
 			if (!hasQuestItems(killer, ANCIENT_SCROLL))
 			{

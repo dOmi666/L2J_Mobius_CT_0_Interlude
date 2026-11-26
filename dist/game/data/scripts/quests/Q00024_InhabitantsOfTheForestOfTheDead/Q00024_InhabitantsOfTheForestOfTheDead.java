@@ -246,7 +246,7 @@ public class Q00024_InhabitantsOfTheForestOfTheDead extends Quest
 	public String onKill(Npc npc, Player player, boolean isSummon)
 	{
 		final QuestState st = getQuestState(player, false);
-		if ((st != null) && st.isCond(9) && (getRandom(100) < 10))
+		if ((st != null) && st.isCond(9) && (getChampionRandom(npc, 100) < 10))
 		{
 			giveItems(player, SUSPICIOUS_TOTEM_DOLL, 1);
 			st.setCond(10, true);

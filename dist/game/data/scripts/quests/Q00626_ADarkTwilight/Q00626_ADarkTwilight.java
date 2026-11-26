@@ -134,7 +134,7 @@ public class Q00626_ADarkTwilight extends Quest
 		{
 			final QuestState qs = getQuestState(partyMember, false);
 			final float chance = MONSTERS.get(npc.getId()) * Config.RATE_QUEST_DROP;
-			if (getRandom(1000) < chance)
+			if (getChampionRandom(npc, 1000) < chance)
 			{
 				giveItems(partyMember, BLOOD_OF_SAINT, 1);
 				if (getQuestItemsCount(partyMember, BLOOD_OF_SAINT) < ITEMS_COUNT_REQUIRED)

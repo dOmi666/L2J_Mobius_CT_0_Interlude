@@ -230,13 +230,13 @@ public class Q00225_TestOfTheSearcher extends Quest
 					{
 						if (getQuestItemsCount(killer, TORN_MAP_PIECE_2ND) < 3)
 						{
-							if (getRandom(100) < 50)
+							if (getChampionRandom(npc, 100) < 50)
 							{
 								giveItems(killer, TORN_MAP_PIECE_2ND, 1);
 								playSound(killer, QuestSound.ITEMSOUND_QUEST_ITEMGET);
 							}
 						}
-						else if (getRandom(100) < 50)
+						else if (getChampionRandom(npc, 100) < 50)
 						{
 							takeItems(killer, TORN_MAP_PIECE_2ND, -1);
 							giveItems(killer, MAKELS_MAP, 1);

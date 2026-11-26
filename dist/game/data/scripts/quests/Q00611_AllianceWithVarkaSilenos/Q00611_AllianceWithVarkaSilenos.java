@@ -293,7 +293,7 @@ public class Q00611_AllianceWithVarkaSilenos extends Quest
 		{
 			final QuestState qs = getQuestState(member, false);
 			final DropInfo info = MOBS.get(npc.getId());
-			if ((qs.getCond() >= info.getMinCond()) && (qs.getCond() < 6) && canGetItem(qs, info.getItemId()) && (getRandom(1000) < info.getChance()))
+			if ((qs.getCond() >= info.getMinCond()) && (qs.getCond() < 6) && canGetItem(qs, info.getItemId()) && (getChampionRandom(npc, 1000) < info.getChance()))
 			{
 				giveItems(member, info.getItemId(), 5);
 			}

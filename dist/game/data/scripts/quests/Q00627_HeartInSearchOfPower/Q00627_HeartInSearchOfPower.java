@@ -185,7 +185,7 @@ public class Q00627_HeartInSearchOfPower extends Quest
 		{
 			final QuestState qs = getQuestState(partyMember, false);
 			final float chance = MONSTERS.get(npc.getId()) * Config.RATE_QUEST_DROP;
-			if (getRandom(1000) < chance)
+			if (getChampionRandom(npc, 1000) < chance)
 			{
 				giveItems(partyMember, BEAD_OF_OBEDIENCE, 1);
 				if (getQuestItemsCount(partyMember, BEAD_OF_OBEDIENCE) < BEAD_OF_OBEDIENCE_COUNT_REQUIRED)

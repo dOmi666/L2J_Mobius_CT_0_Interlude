@@ -420,7 +420,7 @@ public class Q00418_PathOfTheArtisan extends Quest
 			{
 				case VUKU_ORC_FIGHTER:
 				{
-					if (hasQuestItems(killer, FOOTPRINT_OF_THIEF) && !hasQuestItems(killer, STOLEN_SECRET_BOX) && (getRandom(10) < 2))
+					if (hasQuestItems(killer, FOOTPRINT_OF_THIEF) && !hasQuestItems(killer, STOLEN_SECRET_BOX) && (getChampionRandom(npc, 10) < 2))
 					{
 						giveItems(killer, STOLEN_SECRET_BOX, 1);
 						qs.setCond(6, true);
@@ -429,7 +429,7 @@ public class Q00418_PathOfTheArtisan extends Quest
 				}
 				case BOOGLE_RATMAN:
 				{
-					if (hasQuestItems(killer, SILVERYS_RING) && (getQuestItemsCount(killer, BOOGLE_RATMAN_TOOTH) < 10) && (getRandom(10) < 7))
+					if (hasQuestItems(killer, SILVERYS_RING) && (getQuestItemsCount(killer, BOOGLE_RATMAN_TOOTH) < 10) && (getChampionRandom(npc, 10) < 7))
 					{
 						if (getQuestItemsCount(killer, BOOGLE_RATMAN_TOOTH) == 9)
 						{
@@ -452,7 +452,7 @@ public class Q00418_PathOfTheArtisan extends Quest
 				{
 					if (hasQuestItems(killer, SILVERYS_RING) && (getQuestItemsCount(killer, BOOGLE_RATMAN_LEADERS_TOOTH) < 2))
 					{
-						if (getRandom(10) < 5)
+						if (getChampionRandom(npc, 10) < 5)
 						{
 							if (getQuestItemsCount(killer, BOOGLE_RATMAN_LEADERS_TOOTH) == 1)
 							{

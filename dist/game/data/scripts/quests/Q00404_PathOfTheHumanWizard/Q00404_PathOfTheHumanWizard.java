@@ -140,7 +140,7 @@ public class Q00404_PathOfTheHumanWizard extends Quest
 			{
 				case RED_BEAR:
 				{
-					if (hasQuestItems(killer, RUSTY_COIN) && !hasQuestItems(killer, RED_SOIL) && (getRandom(100) < 20))
+					if (hasQuestItems(killer, RUSTY_COIN) && !hasQuestItems(killer, RED_SOIL) && (getChampionRandom(npc, 100) < 20))
 					{
 						giveItems(killer, RED_SOIL, 1);
 						qs.setCond(12, true);
@@ -149,7 +149,7 @@ public class Q00404_PathOfTheHumanWizard extends Quest
 				}
 				case RATMAN_WARRIOR:
 				{
-					if (hasQuestItems(killer, MAP_OF_LUSTER) && !hasQuestItems(killer, KEY_OF_FLAME) && (getRandom(100) < 80))
+					if (hasQuestItems(killer, MAP_OF_LUSTER) && !hasQuestItems(killer, KEY_OF_FLAME) && (getChampionRandom(npc, 100) < 80))
 					{
 						giveItems(killer, KEY_OF_FLAME, 1);
 						qs.setCond(3, true);
@@ -158,7 +158,7 @@ public class Q00404_PathOfTheHumanWizard extends Quest
 				}
 				case WATER_SEER:
 				{
-					if (hasQuestItems(killer, RAMAS_DIARY) && (getQuestItemsCount(killer, SPARKLE_PEBBLE) < 2) && (getRandom(100) < 80))
+					if (hasQuestItems(killer, RAMAS_DIARY) && (getQuestItemsCount(killer, SPARKLE_PEBBLE) < 2) && (getChampionRandom(npc, 100) < 80))
 					{
 						giveItems(killer, SPARKLE_PEBBLE, 1);
 						if (getQuestItemsCount(killer, SPARKLE_PEBBLE) == 2)

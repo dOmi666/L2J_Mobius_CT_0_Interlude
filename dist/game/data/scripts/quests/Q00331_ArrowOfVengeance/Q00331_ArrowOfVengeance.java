@@ -131,7 +131,7 @@ public class Q00331_ArrowOfVengeance extends Quest
 	public String onKill(Npc npc, Player player, boolean isPet)
 	{
 		final QuestState qs = getQuestState(player, false);
-		if ((qs != null) && (getRandom(100) < MONSTERS.get(npc.getId())))
+		if ((qs != null) && (getChampionRandom(npc, 100) < MONSTERS.get(npc.getId())))
 		{
 			switch (npc.getId())
 			{

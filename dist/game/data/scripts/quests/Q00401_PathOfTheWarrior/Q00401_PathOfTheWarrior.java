@@ -197,7 +197,7 @@ public class Q00401_PathOfTheWarrior extends Quest
 				case TRACKER_SKELETON:
 				case TRACKER_SKELETON_LIDER:
 				{
-					if (hasQuestItems(killer, WARRIOR_GUILD_MARK) && (getQuestItemsCount(killer, RUSTED_BRONZE_SWORD1) < 10) && (getRandom(10) < 4))
+					if (hasQuestItems(killer, WARRIOR_GUILD_MARK) && (getQuestItemsCount(killer, RUSTED_BRONZE_SWORD1) < 10) && (getChampionRandom(npc, 10) < 4))
 					{
 						giveItems(killer, RUSTED_BRONZE_SWORD1, 1);
 						if (getQuestItemsCount(killer, RUSTED_BRONZE_SWORD1) == 10)

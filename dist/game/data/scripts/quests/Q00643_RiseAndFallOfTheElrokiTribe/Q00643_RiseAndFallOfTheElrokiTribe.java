@@ -182,7 +182,7 @@ public class Q00643_RiseAndFallOfTheElrokiTribe extends Quest
 		if (CommonUtil.contains(MOBS, npcId))
 		{
 			final float chance = CHANCE_MOBS * Config.RATE_QUEST_DROP;
-			if (getRandom(1000) < chance)
+			if (getChampionRandom(npc, 1000) < chance)
 			{
 				rewardItems(partyMember, BONES_OF_A_PLAINS_DINOSAUR, 8);
 			}
@@ -193,7 +193,7 @@ public class Q00643_RiseAndFallOfTheElrokiTribe extends Quest
 			playSound(partyMember, QuestSound.ITEMSOUND_QUEST_ITEMGET);
 		}
 		
-		if ((npcId == DEINONYCHUS) && (getRandom(1000) < (CHANCE_DEINO * Config.RATE_QUEST_DROP)))
+		if ((npcId == DEINONYCHUS) && (getChampionRandom(npc, 1000) < (CHANCE_DEINO * Config.RATE_QUEST_DROP)))
 		{
 			rewardItems(partyMember, BONES_OF_A_PLAINS_DINOSAUR, 8);
 			playSound(partyMember, QuestSound.ITEMSOUND_QUEST_ITEMGET);

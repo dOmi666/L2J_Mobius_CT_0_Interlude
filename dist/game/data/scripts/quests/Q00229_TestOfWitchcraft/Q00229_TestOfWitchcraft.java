@@ -408,7 +408,7 @@ public class Q00229_TestOfWitchcraft extends Quest
 				case TAMLIN_ORC:
 				case TAMLIN_ORC_ARCHER:
 				{
-					if (hasQuestItems(killer, VADINS_CRUCIFIX) && (getRandom(100) < 50) && (getQuestItemsCount(killer, TAMLIN_ORC_AMULET) < 20))
+					if (hasQuestItems(killer, VADINS_CRUCIFIX) && (getChampionRandom(npc, 100) < 50) && (getQuestItemsCount(killer, TAMLIN_ORC_AMULET) < 20))
 					{
 						giveItems(killer, TAMLIN_ORC_AMULET, 1);
 						if (getQuestItemsCount(killer, TAMLIN_ORC_AMULET) >= 20)

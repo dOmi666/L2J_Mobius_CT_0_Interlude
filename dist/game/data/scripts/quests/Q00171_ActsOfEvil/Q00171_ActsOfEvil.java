@@ -175,7 +175,7 @@ public class Q00171_ActsOfEvil extends Quest
 						}
 						else if (hasQuestItems(killer, RANGERS_REPORT1) && !hasQuestItems(killer, RANGERS_REPORT2))
 						{
-							if (getRandom(100) <= 19)
+							if (getChampionRandom(npc, 100) <= 19)
 							{
 								giveItems(killer, RANGERS_REPORT2, 1);
 								playSound(killer, QuestSound.ITEMSOUND_QUEST_ITEMGET);
@@ -183,7 +183,7 @@ public class Q00171_ActsOfEvil extends Quest
 						}
 						else if (hasQuestItems(killer, RANGERS_REPORT1, RANGERS_REPORT2) && !hasQuestItems(killer, RANGERS_REPORT3))
 						{
-							if (getRandom(100) <= 19)
+							if (getChampionRandom(npc, 100) <= 19)
 							{
 								giveItems(killer, RANGERS_REPORT3, 1);
 								playSound(killer, QuestSound.ITEMSOUND_QUEST_ITEMGET);
@@ -191,7 +191,7 @@ public class Q00171_ActsOfEvil extends Quest
 						}
 						else if (hasQuestItems(killer, RANGERS_REPORT1, RANGERS_REPORT2, RANGERS_REPORT3) && !hasQuestItems(killer, RANGERS_REPORT4))
 						{
-							if (getRandom(100) <= 19)
+							if (getChampionRandom(npc, 100) <= 19)
 							{
 								giveItems(killer, RANGERS_REPORT4, 1);
 								playSound(killer, QuestSound.ITEMSOUND_QUEST_ITEMGET);
@@ -202,7 +202,7 @@ public class Q00171_ActsOfEvil extends Quest
 				}
 				case OL_MAHUM_CAPTAIN:
 				{
-					if (qs.isMemoState(10) && (getQuestItemsCount(killer, OL_MAHUM_CAPTAINS_HEAD) < 30) && (getRandom(100) <= 49))
+					if (qs.isMemoState(10) && (getQuestItemsCount(killer, OL_MAHUM_CAPTAINS_HEAD) < 30) && (getChampionRandom(npc, 100) <= 49))
 					{
 						giveItems(killer, OL_MAHUM_CAPTAINS_HEAD, 1);
 						if (getQuestItemsCount(killer, OL_MAHUM_CAPTAINS_HEAD) == 30)
@@ -218,7 +218,7 @@ public class Q00171_ActsOfEvil extends Quest
 				}
 				case OL_MAHUM_GENERAL:
 				{
-					if (qs.isMemoState(6) && (getRandom(100) <= 9))
+					if (qs.isMemoState(6) && (getChampionRandom(npc, 100) <= 9))
 					{
 						if (!hasQuestItems(killer, WEAPONS_TRADE_CONTRACT))
 						{
@@ -237,7 +237,7 @@ public class Q00171_ActsOfEvil extends Quest
 				{
 					if (qs.isMemoState(2) && (getQuestItemsCount(killer, BLADE_MOLD) < 20))
 					{
-						if (getRandom(100) < 53)
+						if (getChampionRandom(npc, 100) < 53)
 						{
 							giveItems(killer, BLADE_MOLD, 1);
 							if (getQuestItemsCount(killer, BLADE_MOLD) == 20)
@@ -264,7 +264,7 @@ public class Q00171_ActsOfEvil extends Quest
 				{
 					if (qs.isMemoState(2) && (getQuestItemsCount(killer, BLADE_MOLD) < 20))
 					{
-						if (getRandom(100) < 55)
+						if (getChampionRandom(npc, 100) < 55)
 						{
 							giveItems(killer, BLADE_MOLD, 1);
 							if (getQuestItemsCount(killer, BLADE_MOLD) == 20)
@@ -291,7 +291,7 @@ public class Q00171_ActsOfEvil extends Quest
 				{
 					if (qs.isMemoState(2) && (getQuestItemsCount(killer, BLADE_MOLD) < 20))
 					{
-						if (getRandom(100) < 51)
+						if (getChampionRandom(npc, 100) < 51)
 						{
 							giveItems(killer, BLADE_MOLD, 1);
 							if (getQuestItemsCount(killer, BLADE_MOLD) == 20)
@@ -318,7 +318,7 @@ public class Q00171_ActsOfEvil extends Quest
 				{
 					if (qs.isMemoState(2) && (getQuestItemsCount(killer, BLADE_MOLD) < 20))
 					{
-						if (getRandom(2) < 1)
+						if (getChampionRandom(npc, 2) < 1)
 						{
 							giveItems(killer, BLADE_MOLD, 1);
 							if (getQuestItemsCount(killer, BLADE_MOLD) == 20)

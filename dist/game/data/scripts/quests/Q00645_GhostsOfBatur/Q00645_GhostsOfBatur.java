@@ -115,7 +115,7 @@ public class Q00645_GhostsOfBatur extends Quest
 	public String onKill(Npc npc, Player killer, boolean isSummon)
 	{
 		final Player player = getRandomPartyMember(killer, 1);
-		if ((player != null) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, player, false) && (getRandom(100) < 75))
+		if ((player != null) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, player, false) && (getChampionRandom(npc, 100) < 75))
 		{
 			final QuestState qs = getQuestState(player, false);
 			giveItems(killer, CURSED_GRAVE_GOODS, 1);

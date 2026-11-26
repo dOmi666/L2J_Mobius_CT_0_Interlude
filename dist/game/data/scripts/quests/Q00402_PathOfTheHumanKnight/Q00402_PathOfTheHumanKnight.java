@@ -251,7 +251,7 @@ public class Q00402_PathOfTheHumanKnight extends Quest
 				case LANGK_LIZARDMAN_SCOUT:
 				case LANGK_LIZARDMAN:
 				{
-					if (hasQuestItems(killer, EINHASADS_2ND_TEMPLE_BADGE) && (getQuestItemsCount(killer, LIZARDMANS_TOTEM) < 20) && (getRandom(10) < 5))
+					if (hasQuestItems(killer, EINHASADS_2ND_TEMPLE_BADGE) && (getQuestItemsCount(killer, LIZARDMANS_TOTEM) < 20) && (getChampionRandom(npc, 10) < 5))
 					{
 						giveItems(killer, LIZARDMANS_TOTEM, 1);
 						if (getQuestItemsCount(killer, LIZARDMANS_TOTEM) == 20)
@@ -287,7 +287,7 @@ public class Q00402_PathOfTheHumanKnight extends Quest
 				case TALON_SPIDER:
 				case BLADE_SPIDER:
 				{
-					if (hasQuestItems(killer, GLUDIO_GUARDS_3RD_BADGE) && (getQuestItemsCount(killer, GIANT_SPIDERS_HUSK) < 20) && (getRandom(10) < 4))
+					if (hasQuestItems(killer, GLUDIO_GUARDS_3RD_BADGE) && (getQuestItemsCount(killer, GIANT_SPIDERS_HUSK) < 20) && (getChampionRandom(npc, 10) < 4))
 					{
 						giveItems(killer, GIANT_SPIDERS_HUSK, 1);
 						if (getQuestItemsCount(killer, GIANT_SPIDERS_HUSK) == 20)
@@ -303,7 +303,7 @@ public class Q00402_PathOfTheHumanKnight extends Quest
 				}
 				case SILENT_HORROR:
 				{
-					if (hasQuestItems(killer, EINHASADS_3RD_TEMPLE_BADGE) && (getQuestItemsCount(killer, SKULL_OF_SILENT_HORROR) < 10) && (getRandom(10) < 4))
+					if (hasQuestItems(killer, EINHASADS_3RD_TEMPLE_BADGE) && (getQuestItemsCount(killer, SKULL_OF_SILENT_HORROR) < 10) && (getChampionRandom(npc, 10) < 4))
 					{
 						giveItems(killer, SKULL_OF_SILENT_HORROR, 1);
 						if (getQuestItemsCount(killer, SKULL_OF_SILENT_HORROR) == 10)
@@ -335,7 +335,7 @@ public class Q00402_PathOfTheHumanKnight extends Quest
 				}
 				case UNDEAD_PRIEST:
 				{
-					if (hasQuestItems(killer, EINHASADS_1ST_TEMPLE_BADGE) && (getQuestItemsCount(killer, EINHASAD_CRUCIFIX) < 12) && (getRandom(10) < 5))
+					if (hasQuestItems(killer, EINHASADS_1ST_TEMPLE_BADGE) && (getQuestItemsCount(killer, EINHASAD_CRUCIFIX) < 12) && (getChampionRandom(npc, 10) < 5))
 					{
 						giveItems(killer, EINHASAD_CRUCIFIX, 1);
 						if (getQuestItemsCount(killer, EINHASAD_CRUCIFIX) == 12)

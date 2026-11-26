@@ -160,7 +160,7 @@ public class Q00650_ABrokenDream extends Quest
 		if (!randomList.isEmpty())
 		{
 			final Player player = randomList.get(getRandom(randomList.size()));
-			if ((getRandom(1000) < monsterChance) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, player, true))
+			if ((getChampionRandom(npc, 1000) < monsterChance) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, player, true))
 			{
 				giveItems(player, REMNANTS_OF_OLD_DWARVES_DREAMS, 1);
 				playSound(player, QuestSound.ITEMSOUND_QUEST_ITEMGET);

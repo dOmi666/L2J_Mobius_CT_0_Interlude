@@ -133,6 +133,8 @@ import org.l2jmobius.gameserver.util.MinionList;
 public abstract class AbstractScript extends ManagedScript
 {
 	public static final Logger LOGGER = Logger.getLogger(AbstractScript.class.getName());
+	/** Set while the kill handler of a champion monster runs on the current thread. */
+	private static final ThreadLocal<Boolean> CHAMPION_KILL = new ThreadLocal<>();
 	private final Map<ListenerRegisterType, Set<Integer>> _registeredIds = new ConcurrentHashMap<>();
 	private final Collection<AbstractEventListener> _listeners = ConcurrentHashMap.newKeySet();
 	
@@ -2192,7 +2194,8 @@ public abstract class AbstractScript extends ManagedScript
 			return;
 		}
 		
-		int count = countValue;
+		// Champion monster kill: quest item amount multiplier.
+		int count = getChampionKillAmount(itemId, countValue);
 		try
 		{
 			if (itemId == Inventory.ADENA_ID)
@@ -2319,13 +2322,16 @@ public abstract class AbstractScript extends ManagedScript
 	 * @param count
 	 * @param enchantlevel
 	 */
-	public static void giveItems(Player player, int itemId, int count, int enchantlevel)
+	public static void giveItems(Player player, int itemId, int countValue, int enchantlevel)
 	{
-		if (count <= 0)
+		if (countValue <= 0)
 		{
 			return;
 		}
-		
+
+		// Champion monster kill: quest item amount multiplier.
+		final int count = getChampionKillAmount(itemId, countValue);
+
 		// Add items to player's inventory
 		final Item item = player.getInventory().addItem("Quest", itemId, count, player, player.getTarget());
 		if (item == null)
@@ -2613,7 +2619,66 @@ public abstract class AbstractScript extends ManagedScript
 	{
 		return Rnd.get(max);
 	}
-	
+
+	/**
+	 * Same as {@link #getRandom(int)}, but when {@code npc} is a champion monster the roll is divided by the champion standard drop chance multiplier.<br>
+	 * Use it in place of {@code getRandom(max)} in comparisons such as {@code getRandom(100) < chance} to make a hand-rolled quest drop follow ChampionRewardsChance.<br>
+	 * For a normal monster it behaves exactly like {@link #getRandom(int)}.
+	 * @param npc the killed monster
+	 * @param max the maximum value for randomization
+	 * @return a random number from 0 (inclusive) to {@code max} (exclusive), scaled down for champions
+	 */
+	public static double getChampionRandom(Npc npc, int max)
+	{
+		final double roll = Rnd.get(max);
+		if (Config.CHAMPION_ENABLE && (npc != null) && npc.isChampion() && (Config.CHAMPION_REWARDS_CHANCE > 0))
+		{
+			return roll / Config.CHAMPION_REWARDS_CHANCE;
+		}
+		return roll;
+	}
+
+	/**
+	 * Marks the current thread as running (or not) the kill handler of a champion monster.<br>
+	 * While marked, {@link #giveItems(Player, int, int, int)} and {@link #rewardItems(Player, int, int)} multiply the amount of quest items by the champion standard drop amount multiplier.
+	 * @param champion {@code true} while the kill handler of a champion monster runs
+	 * @return the previous state, to be restored when the handler returns
+	 */
+	protected static boolean setChampionKill(boolean champion)
+	{
+		final boolean previous = CHAMPION_KILL.get() != null;
+		if (champion)
+		{
+			CHAMPION_KILL.set(Boolean.TRUE);
+		}
+		else
+		{
+			CHAMPION_KILL.remove();
+		}
+		return previous;
+	}
+
+	/**
+	 * @param itemId the item to give
+	 * @param count the amount to give
+	 * @return the amount multiplied by the champion standard drop amount when a champion kill handler is running and the item is a quest item, otherwise {@code count}
+	 */
+	private static int getChampionKillAmount(int itemId, int count)
+	{
+		if (CHAMPION_KILL.get() == null)
+		{
+			return count;
+		}
+
+		final ItemTemplate template = ItemTable.getInstance().getTemplate(itemId);
+		if ((template == null) || !template.isQuestItem())
+		{
+			return count;
+		}
+
+		return (int) Math.min(Integer.MAX_VALUE, count * (double) Config.CHAMPION_REWARDS_AMOUNT);
+	}
+
 	/**
 	 * Get a random integer from {@code min} (inclusive) to {@code max} (inclusive).<br>
 	 * Use this method instead of importing {@link org.l2jmobius.commons.util.Rnd} utility.

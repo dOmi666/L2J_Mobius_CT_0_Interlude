@@ -124,7 +124,7 @@ public class Q00601_WatchingEyes extends Quest
 	public String onKill(Npc npc, Player player, boolean isSummon)
 	{
 		final QuestState qs = getQuestState(player, false);
-		if ((qs != null) && qs.isCond(1) && (getRandom(1000) < MOBS.get(npc.getId())))
+		if ((qs != null) && qs.isCond(1) && (getChampionRandom(npc, 1000) < MOBS.get(npc.getId())))
 		{
 			giveItems(player, PROOF_OF_AVENGER, 1);
 			if (getQuestItemsCount(player, PROOF_OF_AVENGER) == 100)

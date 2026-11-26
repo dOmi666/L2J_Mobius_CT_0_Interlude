@@ -95,7 +95,7 @@ public class Q00053_LinnaeusSpecialBait extends Quest
 		if (getQuestItemsCount(player, CRIMSON_DRAKE_HEART) < 100)
 		{
 			final float chance = 33 * Config.RATE_QUEST_DROP;
-			if (getRandom(100) < chance)
+			if (getChampionRandom(npc, 100) < chance)
 			{
 				rewardItems(player, CRIMSON_DRAKE_HEART, 1);
 				playSound(player, QuestSound.ITEMSOUND_QUEST_ITEMGET);

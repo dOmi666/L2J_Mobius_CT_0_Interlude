@@ -192,7 +192,7 @@ public class Q00617_GatherTheFlames extends Quest
 			return super.onKill(npc, killer, isSummon);
 		}
 		
-		if (getRandom(1000) < CHANCES.get(npc.getId()))
+		if (getChampionRandom(npc, 1000) < CHANCES.get(npc.getId()))
 		{
 			giveItems(partyMember, TORCH, 10);
 		}

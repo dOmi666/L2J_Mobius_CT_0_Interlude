@@ -74,7 +74,7 @@ public class Q00274_SkirmishWithTheWerewolves extends Quest
 		if ((qs != null) && qs.isCond(1))
 		{
 			giveItems(killer, WEREWOLF_HEAD, 1);
-			if (getRandom(100) <= 5)
+			if (getChampionRandom(npc, 100) <= 5)
 			{
 				giveItems(killer, WEREWOLF_TOTEM, 1);
 			}

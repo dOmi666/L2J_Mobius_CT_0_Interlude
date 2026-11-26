@@ -86,7 +86,7 @@ public class Q00504_CompetitionForTheBanditStronghold extends Quest
 			return null;
 		}
 		
-		if (getRandom(10) < MONSTERS.get(npc.getId()))
+		if (getChampionRandom(npc, 10) < MONSTERS.get(npc.getId()))
 		{
 			giveItems(killer, TARLK_AMULET, 1);
 			if (getQuestItemsCount(killer, TARLK_AMULET) < 30)

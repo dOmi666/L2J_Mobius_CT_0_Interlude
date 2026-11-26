@@ -203,7 +203,7 @@ public class Q00414_PathOfTheOrcRaider extends Quest
 				}
 				case UMBAR_ORC:
 				{
-					if (hasAtLeastOneQuestItem(killer, BETRAYER_UMBAR_REPORT, BETRAYER_ZAKAN_REPORT) && (getQuestItemsCount(killer, HEAD_OF_BETRAYER) < 2) && (getRandom(10) < 2))
+					if (hasAtLeastOneQuestItem(killer, BETRAYER_UMBAR_REPORT, BETRAYER_ZAKAN_REPORT) && (getQuestItemsCount(killer, HEAD_OF_BETRAYER) < 2) && (getChampionRandom(npc, 10) < 2))
 					{
 						giveItems(killer, HEAD_OF_BETRAYER, 1);
 						if (hasQuestItems(killer, BETRAYER_ZAKAN_REPORT))
@@ -227,7 +227,7 @@ public class Q00414_PathOfTheOrcRaider extends Quest
 				}
 				case TIMORA_ORC:
 				{
-					if (qs.isMemoState(3) && !hasQuestItems(killer, TIMORA_ORC_HEAD) && (getRandom(100) < 60))
+					if (qs.isMemoState(3) && !hasQuestItems(killer, TIMORA_ORC_HEAD) && (getChampionRandom(npc, 100) < 60))
 					{
 						giveItems(killer, TIMORA_ORC_HEAD, 1);
 						qs.setCond(7, true);

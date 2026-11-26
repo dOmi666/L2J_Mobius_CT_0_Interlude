@@ -456,7 +456,7 @@ public class Q00372_LegacyOfInsolence extends Quest
 		final ItemChanceHolder item = MONSTER_REWARDS.get(npc.getId());
 		if (npc.getId() == HALLATES_INSPECTOR)
 		{
-			if (getRandom(1000) < item.getChance())
+			if (getChampionRandom(npc, 1000) < item.getChance())
 			{
 				final QuestState qs = getRandomPartyMemberState(killer, -1, 3, npc);
 				if (qs != null)
@@ -468,7 +468,7 @@ public class Q00372_LegacyOfInsolence extends Quest
 			return super.onKill(npc, killer, isSummon);
 		}
 		
-		if (Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, killer, true) && (getRandom(1000) < item.getChance()))
+		if (Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, killer, true) && (getChampionRandom(npc, 1000) < item.getChance()))
 		{
 			Player rewardedPlayer = null;
 			if (!killer.isInParty())

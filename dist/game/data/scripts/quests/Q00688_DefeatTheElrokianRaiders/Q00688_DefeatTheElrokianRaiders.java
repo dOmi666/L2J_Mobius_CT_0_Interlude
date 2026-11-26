@@ -128,7 +128,7 @@ public class Q00688_DefeatTheElrokianRaiders extends Quest
 		}
 		
 		final float chance = DROP_RATE * Config.RATE_QUEST_DROP;
-		if (getRandom(1000) < chance)
+		if (getChampionRandom(npc, 1000) < chance)
 		{
 			rewardItems(partyMember, DINOSAUR_FANG_NECKLACE, 1);
 			playSound(partyMember, QuestSound.ITEMSOUND_QUEST_ITEMGET);

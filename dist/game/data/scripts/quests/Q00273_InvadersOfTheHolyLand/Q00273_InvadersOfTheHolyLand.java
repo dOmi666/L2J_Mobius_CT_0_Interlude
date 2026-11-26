@@ -95,7 +95,7 @@ public class Q00273_InvadersOfTheHolyLand extends Quest
 		final QuestState qs = getQuestState(killer, false);
 		if (qs != null)
 		{
-			if (getRandom(100) <= MONSTERS.get(npc.getId()))
+			if (getChampionRandom(npc, 100) <= MONSTERS.get(npc.getId()))
 			{
 				giveItems(killer, BLACK_SOULSTONE, 1);
 			}

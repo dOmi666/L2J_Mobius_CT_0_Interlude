@@ -362,7 +362,7 @@ public class Q00022_TragedyInVonHellmannForest extends Quest
 			else
 			{
 				final QuestState qs = getQuestState(killer, false);
-				if ((qs != null) && qs.isCond(4) && hasQuestItems(killer, CROSS_OF_EINHASAD) && !hasQuestItems(killer, LOST_SKULL_OF_ELF) && (getRandom(100) < 10))
+				if ((qs != null) && qs.isCond(4) && hasQuestItems(killer, CROSS_OF_EINHASAD) && !hasQuestItems(killer, LOST_SKULL_OF_ELF) && (getChampionRandom(npc, 100) < 10))
 				{
 					giveItems(killer, LOST_SKULL_OF_ELF, 1);
 					qs.setCond(5, true);

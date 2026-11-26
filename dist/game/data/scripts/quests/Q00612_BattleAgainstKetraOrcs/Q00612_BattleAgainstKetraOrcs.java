@@ -119,7 +119,7 @@ public class Q00612_BattleAgainstKetraOrcs extends Quest
 	public String onKill(Npc npc, Player killer, boolean isSummon)
 	{
 		final Player member = getRandomPartyMember(killer, 1);
-		if ((member != null) && (getRandom(1000) < MOBS.get(npc.getId())))
+		if ((member != null) && (getChampionRandom(npc, 1000) < MOBS.get(npc.getId())))
 		{
 			giveItems(member, MOLAR, 10);
 			playSound(member, QuestSound.ITEMSOUND_QUEST_ITEMGET);

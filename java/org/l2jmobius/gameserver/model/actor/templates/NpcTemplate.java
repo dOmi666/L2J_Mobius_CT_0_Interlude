@@ -1163,8 +1163,10 @@ public class NpcTemplate extends CreatureTemplate implements IIdentifiable
 			}
 			case SPOIL:
 			{
+				final boolean champion = victim.isChampion();
+
 				// chance
-				double rateChance = Config.RATE_SPOIL_DROP_CHANCE_MULTIPLIER;
+				double rateChance = Config.RATE_SPOIL_DROP_CHANCE_MULTIPLIER * (champion ? Config.CHAMPION_REWARDS_CHANCE : 1);
 				// premium chance
 				if (Config.PREMIUM_SYSTEM_ENABLED && (killer.getActingPlayer() != null) && killer.getActingPlayer().hasPremiumStatus())
 				{
@@ -1175,7 +1177,7 @@ public class NpcTemplate extends CreatureTemplate implements IIdentifiable
 				if ((Rnd.nextDouble() * 100) < (dropItem.getChance() * rateChance))
 				{
 					// amount is calculated after chance returned success
-					double rateAmount = Config.RATE_SPOIL_DROP_AMOUNT_MULTIPLIER;
+					double rateAmount = Config.RATE_SPOIL_DROP_AMOUNT_MULTIPLIER * (champion ? Config.CHAMPION_REWARDS_AMOUNT : 1);
 					// premium amount
 					if (Config.PREMIUM_SYSTEM_ENABLED && (killer.getActingPlayer() != null) && killer.getActingPlayer().hasPremiumStatus())
 					{

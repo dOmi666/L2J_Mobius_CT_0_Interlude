@@ -108,7 +108,7 @@ public class Q00338_AlligatorHunter extends Quest
 		if (qs != null)
 		{
 			giveItems(player, ALLIGATOR_LEATHER, 1);
-			if (getRandom(100) < SECOND_CHANCE)
+			if (getChampionRandom(npc, 100) < SECOND_CHANCE)
 			{
 				giveItems(player, ALLIGATOR_LEATHER, 1);
 			}

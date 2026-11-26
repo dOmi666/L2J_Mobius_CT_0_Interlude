@@ -91,7 +91,7 @@ public class Q00051_OFullesSpecialBait extends Quest
 		if (getQuestItemsCount(player, LOST_BAIT) < 100)
 		{
 			final float chance = 33 * Config.RATE_QUEST_DROP;
-			if (getRandom(100) < chance)
+			if (getChampionRandom(npc, 100) < chance)
 			{
 				rewardItems(player, LOST_BAIT, 1);
 				playSound(player, QuestSound.ITEMSOUND_QUEST_ITEMGET);

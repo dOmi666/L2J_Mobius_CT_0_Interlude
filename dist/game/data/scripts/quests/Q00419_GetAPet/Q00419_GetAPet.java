@@ -359,7 +359,7 @@ public class Q00419_GetAPet extends Quest
 			{
 				case LESSER_DARK_HORROR:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_3RD_LIST) && (getQuestItemsCount(killer, BLOODY_NAIL) < 50) && (getRandom(100) < 60))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_3RD_LIST) && (getQuestItemsCount(killer, BLOODY_NAIL) < 50) && (getChampionRandom(npc, 100) < 60))
 					{
 						giveItems(killer, BLOODY_NAIL, 1);
 						if (getQuestItemsCount(killer, BLOODY_NAIL) >= 50)
@@ -375,7 +375,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case PROWLER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_3RD_LIST) && (getQuestItemsCount(killer, BLOODY_NAIL) < 50) && (getRandom(100) < 100))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_3RD_LIST) && (getQuestItemsCount(killer, BLOODY_NAIL) < 50) && (getChampionRandom(npc, 100) < 100))
 					{
 						giveItems(killer, BLOODY_NAIL, 1);
 						if (getQuestItemsCount(killer, BLOODY_NAIL) >= 50)
@@ -391,7 +391,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case GIANT_SPIDER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_1ST_LIST) && (getQuestItemsCount(killer, BLOODY_FANG) < 50) && (getRandom(100) < 60))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_1ST_LIST) && (getQuestItemsCount(killer, BLOODY_FANG) < 50) && (getChampionRandom(npc, 100) < 60))
 					{
 						giveItems(killer, BLOODY_FANG, 1);
 						if (getQuestItemsCount(killer, BLOODY_FANG) >= 50)
@@ -407,7 +407,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case DARK_HORROR:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_3RD_LIST) && (getQuestItemsCount(killer, BLOODY_NAIL) < 50) && (getRandom(100) < 75))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_3RD_LIST) && (getQuestItemsCount(killer, BLOODY_NAIL) < 50) && (getChampionRandom(npc, 100) < 75))
 					{
 						giveItems(killer, BLOODY_NAIL, 1);
 						if (getQuestItemsCount(killer, BLOODY_NAIL) >= 50)
@@ -423,7 +423,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case TALON_SPIDER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_1ST_LIST) && (getQuestItemsCount(killer, BLOODY_FANG) < 50) && (getRandom(100) < 75))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_1ST_LIST) && (getQuestItemsCount(killer, BLOODY_FANG) < 50) && (getChampionRandom(npc, 100) < 75))
 					{
 						giveItems(killer, BLOODY_FANG, 1);
 						if (getQuestItemsCount(killer, BLOODY_FANG) >= 50)
@@ -439,7 +439,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case BLADE_SPIDER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_1ST_LIST) && (getQuestItemsCount(killer, BLOODY_FANG) < 50) && (getRandom(100) < 100))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_1ST_LIST) && (getQuestItemsCount(killer, BLOODY_FANG) < 50) && (getChampionRandom(npc, 100) < 100))
 					{
 						giveItems(killer, BLOODY_FANG, 1);
 						if (getQuestItemsCount(killer, BLOODY_FANG) >= 50)
@@ -455,7 +455,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case HOOK_SPIDER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_2ND_LIST) && (getQuestItemsCount(killer, BLOODY_CLAW) < 50) && (getRandom(100) < 75))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_2ND_LIST) && (getQuestItemsCount(killer, BLOODY_CLAW) < 50) && (getChampionRandom(npc, 100) < 75))
 					{
 						giveItems(killer, BLOODY_CLAW, 1);
 						if (getQuestItemsCount(killer, BLOODY_CLAW) >= 50)
@@ -471,7 +471,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case HUNTER_TARANTULA:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_5TH_LIST) && (getQuestItemsCount(killer, BLOODY_TARANTULA_NAIL) < 50) && (getRandom(100) < 75))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_5TH_LIST) && (getQuestItemsCount(killer, BLOODY_TARANTULA_NAIL) < 50) && (getChampionRandom(npc, 100) < 75))
 					{
 						giveItems(killer, BLOODY_TARANTULA_NAIL, 1);
 						if (getQuestItemsCount(killer, BLOODY_TARANTULA_NAIL) >= 50)
@@ -487,7 +487,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case CRIMSON_SPIDER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_2ND_LIST) && (getQuestItemsCount(killer, BLOODY_CLAW) < 50) && (getRandom(100) < 60))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_2ND_LIST) && (getQuestItemsCount(killer, BLOODY_CLAW) < 50) && (getChampionRandom(npc, 100) < 60))
 					{
 						giveItems(killer, BLOODY_CLAW, 1);
 						if (getQuestItemsCount(killer, BLOODY_CLAW) >= 50)
@@ -503,7 +503,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case PINCER_SPIDER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_2ND_LIST) && (getQuestItemsCount(killer, BLOODY_CLAW) < 50) && (getRandom(100) < 100))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_2ND_LIST) && (getQuestItemsCount(killer, BLOODY_CLAW) < 50) && (getChampionRandom(npc, 100) < 100))
 					{
 						giveItems(killer, BLOODY_CLAW, 1);
 						if (getQuestItemsCount(killer, BLOODY_CLAW) >= 50)
@@ -519,7 +519,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case KASHA_SPIDER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_4TH_LIST) && (getQuestItemsCount(killer, BLOODY_KASHA_FANG) < 50) && (getRandom(100) < 60))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_4TH_LIST) && (getQuestItemsCount(killer, BLOODY_KASHA_FANG) < 50) && (getChampionRandom(npc, 100) < 60))
 					{
 						giveItems(killer, BLOODY_KASHA_FANG, 1);
 						if (getQuestItemsCount(killer, BLOODY_KASHA_FANG) >= 50)
@@ -535,7 +535,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case KASHA_FANG_SPIDER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_4TH_LIST) && (getQuestItemsCount(killer, BLOODY_KASHA_FANG) < 50) && (getRandom(100) < 75))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_4TH_LIST) && (getQuestItemsCount(killer, BLOODY_KASHA_FANG) < 50) && (getChampionRandom(npc, 100) < 75))
 					{
 						giveItems(killer, BLOODY_KASHA_FANG, 1);
 						if (getQuestItemsCount(killer, BLOODY_KASHA_FANG) >= 50)
@@ -551,7 +551,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case KASHA_BLADE_SPIDER:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_4TH_LIST) && (getQuestItemsCount(killer, BLOODY_KASHA_FANG) < 50) && (getRandom(100) < 100))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_4TH_LIST) && (getQuestItemsCount(killer, BLOODY_KASHA_FANG) < 50) && (getChampionRandom(npc, 100) < 100))
 					{
 						giveItems(killer, BLOODY_KASHA_FANG, 1);
 						if (getQuestItemsCount(killer, BLOODY_KASHA_FANG) >= 50)
@@ -567,7 +567,7 @@ public class Q00419_GetAPet extends Quest
 				}
 				case PLUNDER_TARANTULA:
 				{
-					if (hasQuestItems(killer, ANIMAL_SLAYERS_5TH_LIST) && (getQuestItemsCount(killer, BLOODY_TARANTULA_NAIL) < 50) && (getRandom(100) < 100))
+					if (hasQuestItems(killer, ANIMAL_SLAYERS_5TH_LIST) && (getQuestItemsCount(killer, BLOODY_TARANTULA_NAIL) < 50) && (getChampionRandom(npc, 100) < 100))
 					{
 						giveItems(killer, BLOODY_TARANTULA_NAIL, 1);
 						if (getQuestItemsCount(killer, BLOODY_TARANTULA_NAIL) >= 50)

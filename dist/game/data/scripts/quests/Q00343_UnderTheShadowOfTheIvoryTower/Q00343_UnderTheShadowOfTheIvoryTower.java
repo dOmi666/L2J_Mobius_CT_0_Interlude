@@ -512,7 +512,7 @@ public class Q00343_UnderTheShadowOfTheIvoryTower extends Quest
 				case MANASHEN_GARGOYLE:
 				case ENCHANTED_MONSTEREYE:
 				{
-					if (getRandom(100) < 63)
+					if (getChampionRandom(npc, 100) < 63)
 					{
 						giveItems(killer, NEBULITE_ORB, 1);
 						playSound(killer, QuestSound.ITEMSOUND_QUEST_ITEMGET);
@@ -526,7 +526,7 @@ public class Q00343_UnderTheShadowOfTheIvoryTower extends Quest
 				}
 				case ENCHANTED_STONE_GOLEM:
 				{
-					if (getRandom(100) < 65)
+					if (getChampionRandom(npc, 100) < 65)
 					{
 						giveItems(killer, NEBULITE_ORB, 1);
 						playSound(killer, QuestSound.ITEMSOUND_QUEST_ITEMGET);
@@ -540,7 +540,7 @@ public class Q00343_UnderTheShadowOfTheIvoryTower extends Quest
 				}
 				case ENCHANTED_IRON_GOLEM:
 				{
-					if (getRandom(100) < 68)
+					if (getChampionRandom(npc, 100) < 68)
 					{
 						giveItems(killer, NEBULITE_ORB, 1);
 						playSound(killer, QuestSound.ITEMSOUND_QUEST_ITEMGET);

@@ -122,7 +122,7 @@ public class Q00300_HuntingLetoLizardman extends Quest
 		if (partyMember != null)
 		{
 			final QuestState qs = getQuestState(partyMember, false);
-			if (qs.isCond(1) && (getRandom(1000) < MOBS_SAC.get(npc.getId())))
+			if (qs.isCond(1) && (getChampionRandom(npc, 1000) < MOBS_SAC.get(npc.getId())))
 			{
 				giveItems(player, BRACELET_OF_LIZARDMAN, 1);
 				if (getQuestItemsCount(player, BRACELET_OF_LIZARDMAN) == REQUIRED_BRACELET_COUNT)

@@ -356,7 +356,7 @@ public class Q00327_RecoverTheFarmland extends Quest
 				giveItems(killer, TUREK_DOG_TAG, 1);
 			}
 			
-			if (getRandom(100) < FRAGMENTS_DROP_PROB.get(npc.getId()))
+			if (getChampionRandom(npc, 100) < FRAGMENTS_DROP_PROB.get(npc.getId()))
 			{
 				giveItems(killer, getRandom(CLAY_URN_FRAGMENT, JADE_NECKLACE_BEAD), 1);
 			}

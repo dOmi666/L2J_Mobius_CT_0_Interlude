@@ -80,7 +80,7 @@ public class Q00262_TradeWithTheIvoryTower extends Quest
 		
 		final QuestState qs = getQuestState(partyMember, false);
 		final float chance = (MOBS_SAC.get(npc.getId()) * Config.RATE_QUEST_DROP);
-		if (getRandom(10) < chance)
+		if (getChampionRandom(npc, 10) < chance)
 		{
 			rewardItems(player, SPORE_SAC, 1);
 			if (getQuestItemsCount(player, SPORE_SAC) >= REQUIRED_ITEM_COUNT)

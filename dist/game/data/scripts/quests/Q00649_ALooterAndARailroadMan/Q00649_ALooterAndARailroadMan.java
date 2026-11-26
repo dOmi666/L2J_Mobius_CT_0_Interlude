@@ -122,7 +122,7 @@ public class Q00649_ALooterAndARailroadMan extends Quest
 	public String onKill(Npc npc, Player killer, boolean isSummon)
 	{
 		final QuestState qs = getQuestState(killer, false);
-		if ((qs != null) && qs.isCond(1) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, killer, false) && (getRandom(1000) < MONSTERS.get(npc.getId())))
+		if ((qs != null) && qs.isCond(1) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, killer, false) && (getChampionRandom(npc, 1000) < MONSTERS.get(npc.getId())))
 		{
 			giveItems(killer, THIEF_GUILD_MARK, 1);
 			if (getQuestItemsCount(killer, THIEF_GUILD_MARK) == 200)

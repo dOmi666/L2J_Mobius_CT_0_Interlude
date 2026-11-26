@@ -76,7 +76,7 @@ public class Q00165_ShilensHunt extends Quest
 	public String onKill(Npc npc, Player killer, boolean isSummon)
 	{
 		final QuestState qs = getQuestState(killer, false);
-		if ((qs != null) && qs.isCond(1) && (getRandom(3) < MONSTERS.get(npc.getId())))
+		if ((qs != null) && qs.isCond(1) && (getChampionRandom(npc, 3) < MONSTERS.get(npc.getId())))
 		{
 			giveItems(killer, DARK_BEZOAR, 1);
 			if (getQuestItemsCount(killer, DARK_BEZOAR) < REQUIRED_COUNT)

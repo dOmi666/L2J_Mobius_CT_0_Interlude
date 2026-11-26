@@ -206,7 +206,7 @@ public class Q00408_PathOfTheElvenWizard extends Quest
 			{
 				case DRYAD_ELDER:
 				{
-					if (hasQuestItems(killer, SAP_OF_THE_MOTHER_TREE) && (getQuestItemsCount(killer, GOLD_LEAVES) < 5) && (getRandom(100) < 40))
+					if (hasQuestItems(killer, SAP_OF_THE_MOTHER_TREE) && (getQuestItemsCount(killer, GOLD_LEAVES) < 5) && (getChampionRandom(npc, 100) < 40))
 					{
 						giveItems(killer, GOLD_LEAVES, 1);
 						if (getQuestItemsCount(killer, GOLD_LEAVES) == 5)
@@ -222,7 +222,7 @@ public class Q00408_PathOfTheElvenWizard extends Quest
 				}
 				case SUKAR_WERERAT_LEADER:
 				{
-					if (hasQuestItems(killer, LUCKY_POTPOURRI) && (getQuestItemsCount(killer, AMETHYST) < 2) && (getRandom(100) < 40))
+					if (hasQuestItems(killer, LUCKY_POTPOURRI) && (getQuestItemsCount(killer, AMETHYST) < 2) && (getChampionRandom(npc, 100) < 40))
 					{
 						giveItems(killer, AMETHYST, 1);
 						if (getQuestItemsCount(killer, AMETHYST) == 2)
@@ -238,7 +238,7 @@ public class Q00408_PathOfTheElvenWizard extends Quest
 				}
 				case PINCER_SPIDER:
 				{
-					if (hasQuestItems(killer, GREENISS_CHARM) && (getQuestItemsCount(killer, RED_DOWN) < 5) && (getRandom(100) < 70))
+					if (hasQuestItems(killer, GREENISS_CHARM) && (getQuestItemsCount(killer, RED_DOWN) < 5) && (getChampionRandom(npc, 100) < 70))
 					{
 						giveItems(killer, RED_DOWN, 1);
 						if (getQuestItemsCount(killer, RED_DOWN) == 5)

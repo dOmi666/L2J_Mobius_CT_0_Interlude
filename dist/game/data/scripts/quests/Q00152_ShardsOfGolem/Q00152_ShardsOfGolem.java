@@ -88,7 +88,7 @@ public class Q00152_ShardsOfGolem extends Quest
 	public String onKill(Npc npc, Player killer, boolean isSummon)
 	{
 		final QuestState qs = getQuestState(killer, false);
-		if ((qs != null) && qs.isCond(2) && (getRandom(100) < 30) && (getQuestItemsCount(killer, GOLEM_SHARD) < 5))
+		if ((qs != null) && qs.isCond(2) && (getChampionRandom(npc, 100) < 30) && (getQuestItemsCount(killer, GOLEM_SHARD) < 5))
 		{
 			giveItems(killer, GOLEM_SHARD, 1);
 			if (getQuestItemsCount(killer, GOLEM_SHARD) >= 5)

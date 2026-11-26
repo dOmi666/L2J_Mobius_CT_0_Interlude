@@ -92,7 +92,7 @@ public class Q00050_LanoscosSpecialBait extends Quest
 		if (getQuestItemsCount(player, ESSENCE_OF_WIND) < 100)
 		{
 			final float chance = 33 * Config.RATE_QUEST_DROP;
-			if (getRandom(100) < chance)
+			if (getChampionRandom(npc, 100) < chance)
 			{
 				rewardItems(player, ESSENCE_OF_WIND, 1);
 				playSound(player, QuestSound.ITEMSOUND_QUEST_ITEMGET);

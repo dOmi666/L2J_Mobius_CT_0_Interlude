@@ -102,13 +102,13 @@ public class Q00360_PlunderTheirSupplies extends Quest
 			return super.onKill(npc, killer, isPet);
 		}
 		
-		if (getRandom(100) < MONSTER_DROP_CHANCES.get(npc.getId()))
+		if (getChampionRandom(npc, 100) < MONSTER_DROP_CHANCES.get(npc.getId()))
 		{
 			giveItems(killer, SUPPLY_ITEMS, 1);
 			playSound(killer, QuestSound.ITEMSOUND_QUEST_ITEMGET);
 		}
 		
-		if (getRandom(100) < 10)
+		if (getChampionRandom(npc, 100) < 10)
 		{
 			if (getQuestItemsCount(killer, SUSPICIOUS_DOCUMENT_PIECE) < 4)
 			{

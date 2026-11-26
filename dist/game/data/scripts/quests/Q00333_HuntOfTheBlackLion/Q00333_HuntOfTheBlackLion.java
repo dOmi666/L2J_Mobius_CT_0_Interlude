@@ -700,11 +700,11 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 				{
 					if (hasQuestItems(killer, SOPHYAS_4TH_ORDER))
 					{
-						if (getRandom(100) < 55)
+						if (getChampionRandom(npc, 100) < 55)
 						{
 							giveItems(killer, STAKATO_TALON, 1);
 						}
-						if (getRandom(100) < 12)
+						if (getChampionRandom(npc, 100) < 12)
 						{
 							giveItems(killer, CARGO_BOX_4TH, 1);
 						}
@@ -723,7 +723,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, UNDEAD_ASH, 1);
 						}
-						if (getRandom(100) < 11)
+						if (getChampionRandom(npc, 100) < 11)
 						{
 							giveItems(killer, CARGO_BOX_1ST, 1);
 						}
@@ -734,11 +734,11 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 				{
 					if (hasQuestItems(killer, SOPHYAS_1ST_ORDER))
 					{
-						if (getRandom(100) < 60)
+						if (getChampionRandom(npc, 100) < 60)
 						{
 							giveItems(killer, UNDEAD_ASH, 1);
 						}
-						if (getRandom(100) < 8)
+						if (getChampionRandom(npc, 100) < 8)
 						{
 							giveItems(killer, CARGO_BOX_1ST, 1);
 						}
@@ -749,11 +749,11 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 				{
 					if (hasQuestItems(killer, SOPHYAS_1ST_ORDER))
 					{
-						if (getRandom(100) < 60)
+						if (getChampionRandom(npc, 100) < 60)
 						{
 							giveItems(killer, UNDEAD_ASH, 1);
 						}
-						if (getRandom(100) < 9)
+						if (getChampionRandom(npc, 100) < 9)
 						{
 							giveItems(killer, CARGO_BOX_1ST, 1);
 						}
@@ -768,7 +768,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, UNDEAD_ASH, 1);
 						}
-						if (getRandom(100) < 12)
+						if (getChampionRandom(npc, 100) < 12)
 						{
 							giveItems(killer, CARGO_BOX_1ST, 1);
 						}
@@ -783,7 +783,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, UNDEAD_ASH, 1);
 						}
-						if (getRandom(100) < 13)
+						if (getChampionRandom(npc, 100) < 13)
 						{
 							giveItems(killer, CARGO_BOX_1ST, 1);
 						}
@@ -798,7 +798,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, UNDEAD_ASH, 1);
 						}
-						if (getRandom(100) < 15)
+						if (getChampionRandom(npc, 100) < 15)
 						{
 							giveItems(killer, CARGO_BOX_1ST, 1);
 						}
@@ -813,7 +813,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, BLOODY_AXE_INSIGNIA, 1);
 						}
-						if (getRandom(100) < 9)
+						if (getChampionRandom(npc, 100) < 9)
 						{
 							giveItems(killer, CARGO_BOX_2ND, 1);
 						}
@@ -828,7 +828,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, BLOODY_AXE_INSIGNIA, 1);
 						}
-						if (getRandom(100) < 10)
+						if (getChampionRandom(npc, 100) < 10)
 						{
 							giveItems(killer, CARGO_BOX_2ND, 1);
 						}
@@ -843,7 +843,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, BLOODY_AXE_INSIGNIA, 1);
 						}
-						if (getRandom(100) < 11)
+						if (getChampionRandom(npc, 100) < 11)
 						{
 							giveItems(killer, CARGO_BOX_2ND, 1);
 						}
@@ -858,7 +858,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, BLOODY_AXE_INSIGNIA, 1);
 						}
-						if (getRandom(100) < 12)
+						if (getChampionRandom(npc, 100) < 12)
 						{
 							giveItems(killer, CARGO_BOX_2ND, 1);
 						}
@@ -873,7 +873,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, BLOODY_AXE_INSIGNIA, 1);
 						}
-						if (getRandom(100) < 13)
+						if (getChampionRandom(npc, 100) < 13)
 						{
 							giveItems(killer, CARGO_BOX_2ND, 1);
 						}
@@ -884,11 +884,11 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 				{
 					if (hasQuestItems(killer, SOPHYAS_4TH_ORDER))
 					{
-						if (getRandom(100) < 60)
+						if (getChampionRandom(npc, 100) < 60)
 						{
 							giveItems(killer, STAKATO_TALON, 1);
 						}
-						if (getRandom(100) < 13)
+						if (getChampionRandom(npc, 100) < 13)
 						{
 							giveItems(killer, CARGO_BOX_4TH, 1);
 						}
@@ -903,11 +903,11 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 				{
 					if (hasQuestItems(killer, SOPHYAS_4TH_ORDER))
 					{
-						if (getRandom(100) < 56)
+						if (getChampionRandom(npc, 100) < 56)
 						{
 							giveItems(killer, STAKATO_TALON, 1);
 						}
-						if (getRandom(100) < 14)
+						if (getChampionRandom(npc, 100) < 14)
 						{
 							giveItems(killer, CARGO_BOX_4TH, 1);
 						}
@@ -922,11 +922,11 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 				{
 					if (hasQuestItems(killer, SOPHYAS_4TH_ORDER))
 					{
-						if (getRandom(100) < 60)
+						if (getChampionRandom(npc, 100) < 60)
 						{
 							giveItems(killer, STAKATO_TALON, 1);
 						}
-						if (getRandom(100) < 15)
+						if (getChampionRandom(npc, 100) < 15)
 						{
 							giveItems(killer, CARGO_BOX_4TH, 1);
 						}
@@ -946,7 +946,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, DELU_LIZARDMAN_FANG, 1);
 						}
-						if (getRandom(100) < 14)
+						if (getChampionRandom(npc, 100) < 14)
 						{
 							giveItems(killer, CARGO_BOX_3RD, 1);
 						}
@@ -966,7 +966,7 @@ public class Q00333_HuntOfTheBlackLion extends Quest
 						{
 							giveItems(killer, DELU_LIZARDMAN_FANG, 1);
 						}
-						if (getRandom(100) < 15)
+						if (getChampionRandom(npc, 100) < 15)
 						{
 							giveItems(killer, CARGO_BOX_3RD, 1);
 						}

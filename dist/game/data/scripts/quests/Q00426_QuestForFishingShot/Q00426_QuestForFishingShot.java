@@ -372,7 +372,7 @@ public class Q00426_QuestForFishingShot extends Quest
 		{
 			if (MOBS_SPECIAL.containsKey(npc.getId()))
 			{
-				if (getRandom(1000) <= MOBS_SPECIAL.get(npc.getId()).chance)
+				if (getChampionRandom(npc, 1000) <= MOBS_SPECIAL.get(npc.getId()).chance)
 				{
 					rewardItems(qs.getPlayer(), SWEET_FLUID, MOBS_SPECIAL.get(npc.getId()).reward + 1);
 				}
@@ -384,7 +384,7 @@ public class Q00426_QuestForFishingShot extends Quest
 			}
 			else
 			{
-				if (getRandom(1000) <= MOBS.get(npc.getId()).chance)
+				if (getChampionRandom(npc, 1000) <= MOBS.get(npc.getId()).chance)
 				{
 					rewardItems(qs.getPlayer(), SWEET_FLUID, MOBS.get(npc.getId()).reward);
 					playSound(qs.getPlayer(), QuestSound.ITEMSOUND_QUEST_ITEMGET);

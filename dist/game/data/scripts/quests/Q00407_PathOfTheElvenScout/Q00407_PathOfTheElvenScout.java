@@ -155,7 +155,7 @@ public class Q00407_PathOfTheElvenScout extends Quest
 			
 			if (npc.getId() == OL_MAHUM_SENTRY)
 			{
-				if (qs.isCond(5) && (getRandom(10) < 6) && hasQuestItems(qs.getPlayer(), MORETTIES_HERB, MORETTIS_LETTER) && !hasQuestItems(qs.getPlayer(), RUSTED_KEY))
+				if (qs.isCond(5) && (getChampionRandom(npc, 10) < 6) && hasQuestItems(qs.getPlayer(), MORETTIES_HERB, MORETTIS_LETTER) && !hasQuestItems(qs.getPlayer(), RUSTED_KEY))
 				{
 					giveItems(qs.getPlayer(), RUSTED_KEY, 1);
 					qs.setCond(6, true);
