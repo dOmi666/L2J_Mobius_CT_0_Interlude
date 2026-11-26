@@ -37,6 +37,7 @@ import org.l2jmobius.gameserver.model.actor.Player;
 import org.l2jmobius.gameserver.model.holders.DropGroupHolder;
 import org.l2jmobius.gameserver.model.holders.DropHolder;
 import org.l2jmobius.gameserver.model.item.ItemTemplate;
+import org.l2jmobius.gameserver.model.itemcontainer.Inventory;
 import org.l2jmobius.gameserver.network.serverpackets.NpcHtmlMessage;
 import org.l2jmobius.gameserver.util.HtmlUtil;
 import org.l2jmobius.gameserver.util.Util;
@@ -298,12 +299,13 @@ public class NpcViewMod implements IBypassHandler
 			final ItemTemplate item = ItemTable.getInstance().getTemplate(dropItem.getItemId());
 			
 			// real time server rate calculations
+			final boolean champion = npc.isChampion();
 			double rateChance = 1;
 			double rateAmount = 1;
 			if (dropType == DropType.SPOIL)
 			{
-				rateChance = Config.RATE_SPOIL_DROP_CHANCE_MULTIPLIER;
-				rateAmount = Config.RATE_SPOIL_DROP_AMOUNT_MULTIPLIER;
+				rateChance = Config.RATE_SPOIL_DROP_CHANCE_MULTIPLIER * (champion ? Config.CHAMPION_REWARDS_CHANCE : 1);
+				rateAmount = Config.RATE_SPOIL_DROP_AMOUNT_MULTIPLIER * (champion ? Config.CHAMPION_REWARDS_AMOUNT : 1);
 				
 				// also check premium rates if available
 				if (Config.PREMIUM_SYSTEM_ENABLED && player.hasPremiumStatus())
@@ -317,6 +319,10 @@ public class NpcViewMod implements IBypassHandler
 				if (Config.RATE_DROP_CHANCE_BY_ID.get(dropItem.getItemId()) != null)
 				{
 					rateChance *= Config.RATE_DROP_CHANCE_BY_ID.get(dropItem.getItemId());
+					if (champion && (dropItem.getItemId() == Inventory.ADENA_ID))
+					{
+						rateChance *= Config.CHAMPION_ADENAS_REWARDS_CHANCE;
+					}
 				}
 				else if (item.hasExImmediateEffect())
 				{
@@ -328,12 +334,16 @@ public class NpcViewMod implements IBypassHandler
 				}
 				else
 				{
-					rateChance *= Config.RATE_DEATH_DROP_CHANCE_MULTIPLIER;
+					rateChance *= Config.RATE_DEATH_DROP_CHANCE_MULTIPLIER * (champion ? Config.CHAMPION_REWARDS_CHANCE : 1);
 				}
 				
 				if (Config.RATE_DROP_AMOUNT_BY_ID.get(dropItem.getItemId()) != null)
 				{
 					rateAmount *= Config.RATE_DROP_AMOUNT_BY_ID.get(dropItem.getItemId());
+					if (champion && (dropItem.getItemId() == Inventory.ADENA_ID))
+					{
+						rateAmount *= Config.CHAMPION_ADENAS_REWARDS_AMOUNT;
+					}
 				}
 				else if (item.hasExImmediateEffect())
 				{
@@ -345,7 +355,7 @@ public class NpcViewMod implements IBypassHandler
 				}
 				else
 				{
-					rateAmount *= Config.RATE_DEATH_DROP_AMOUNT_MULTIPLIER;
+					rateAmount *= Config.RATE_DEATH_DROP_AMOUNT_MULTIPLIER * (champion ? Config.CHAMPION_REWARDS_AMOUNT : 1);
 				}
 				
 				// also check premium rates if available
