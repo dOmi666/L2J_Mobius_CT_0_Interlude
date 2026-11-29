@@ -2,227 +2,336 @@
 	<npcs>
 		<npc>50050</npc> <!-- gmshop -->
 	</npcs>
+	<item>
+    <ingredient id="57" count="40000000"/>
+    <production id="5808" count="1"/> <!-- Party Mask -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="6394" count="1"/> <!-- Red Party Mask -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="6843" count="1"/> <!-- Cat Ear -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="6844" count="1"/> <!-- Lady's Hair Pin -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="6845" count="1"/> <!-- Pirate's Eye Patch -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="6846" count="1"/> <!-- Monocle -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7059" count="1"/> <!-- Golden Festival Mask -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7060" count="1"/> <!-- Tateossian Hairband -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7680" count="1"/> <!-- Raccoon Ears -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7681" count="1"/> <!-- Outlaw's Eyepatch -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7682" count="1"/> <!-- Maiden's Hairpin -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7683" count="1"/> <!-- Rabbit Ears -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7694" count="1"/> <!-- Noblesse Tiara -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7695" count="1"/> <!-- Forget-me-not Hairpin -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7696" count="1"/> <!-- Daisy Hairpin -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7836" count="1"/> <!-- Santa's Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7837" count="1"/> <!-- Sayha's White Mask -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7839" count="1"/> <!-- Gran Kain's Black Mask -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7840" count="1"/> <!-- Rabbit Ears (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7841" count="1"/> <!-- Racoon Ears (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7842" count="1"/> <!-- Cat Ears (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7843" count="1"/> <!-- Pirate's Eyepatch (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7844" count="1"/> <!-- Monocle (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7845" count="1"/> <!-- Outlaw's Eyepatch (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7846" count="1"/> <!-- Lady's Hairpin (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7847" count="1"/> <!-- Noblewoman's Hairpin (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7848" count="1"/> <!-- Forget-me-not Hairpin (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="7849" count="1"/> <!-- Daisy Hairpin (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8177" count="1"/> <!-- Raid Challenger's Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8178" count="1"/> <!-- Raid Adventurer's Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8179" count="1"/> <!-- Raid Master's Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8180" count="1"/> <!-- Circlet of Ice Fairy Sirra -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8181" count="1"/> <!-- Academy Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8184" count="1"/> <!-- Party Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8185" count="1"/> <!-- Feathered Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8186" count="1"/> <!-- Artisan's Goggles -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8187" count="1"/> <!-- Demon Horns -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8188" count="1"/> <!-- Little Angel Wings -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8189" count="1"/> <!-- Fairy Antennae -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8552" count="1"/> <!-- Mask of Spirits -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8557" count="1"/> <!-- Blue Party Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8558" count="1"/> <!-- Eva's Mark -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8559" count="1"/> <!-- Diadem -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8560" count="1"/> <!-- Teddy Bear Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8561" count="1"/> <!-- Piggy Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8562" count="1"/> <!-- Jester Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8563" count="1"/> <!-- Wizard Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8564" count="1"/> <!-- Dapper Cap -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8565" count="1"/> <!-- Romantic Chapeau -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8566" count="1"/> <!-- Iron Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8567" count="1"/> <!-- Valakas Slayer Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8568" count="1"/> <!-- Antharas Slayer Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8569" count="1"/> <!-- Half Face Mask -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8660" count="1"/> <!-- Demon Horns -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8661" count="1"/> <!-- Mask of Spirits -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8662" count="1"/> <!-- Fairy Antennae (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8910" count="1"/> <!-- Black Feather Mask (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8911" count="1"/> <!-- Black Half-Mask (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8912" count="1"/> <!-- Single Stem Flower -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8913" count="1"/> <!-- Butterfly Hairpin -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8914" count="1"/> <!-- Luxurious Gold Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8915" count="1"/> <!-- Luxurious Silver Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8916" count="1"/> <!-- Eye Patch -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8917" count="1"/> <!-- Goddess Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8918" count="1"/> <!-- Leather Cap -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8919" count="1"/> <!-- First Mate's Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8920" count="1"/> <!-- Angel Halo -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8921" count="1"/> <!-- Demon Circlet -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8922" count="1"/> <!-- Pirate Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8923" count="1"/> <!-- Scar -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8936" count="1"/> <!-- Santa's Antlers -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8947" count="1"/> <!-- L2 Day: Rabbit Ears -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8948" count="1"/> <!-- L2 Day: Little Angel Wings -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8949" count="1"/> <!-- L2 Day: Fairy Antennae -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8950" count="1"/> <!-- L2 Day: Feathered Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="8951" count="1"/> <!-- L2 Day: Artisan's Goggles -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="9138" count="1"/> <!-- Santa's Hat -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="9145" count="1"/> <!-- Little Angel Wings (Event) -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="9158" count="1"/> <!-- Golden Circlet of Redemption -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="9159" count="1"/> <!-- Silver Circlet of Salvation -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="9160" count="1"/> <!-- Pig Wrangler's Cap -->
+    </item>
+    <item>
+    <ingredient id="57" count="40000000"/>
+    <production id="9208" count="1"/> <!-- Phantom Mask (Event) -->
+    </item>
 
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="7681" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="7682" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="7695" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="7696" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="7836" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="6843" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="6844" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="6845" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="6846" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="7059" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8177" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8178" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8179" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8180" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8184" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8185" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8186" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8188" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8189" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8557" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8558" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8559" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8560" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8561" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8562" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8564" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8565" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8566" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8567" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8569" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8660" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8661" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8912" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8913" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8914" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8915" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8916" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8917" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8918" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8920" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8921" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8923" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8936" count="1"/>
-	</item>
-	<!-- Quest item Noble-->
-	<item>
-	<ingredient id="57" count="40000000"/>
-	<production id="8912" count="1"/>
-	</item>
+
 	<!-- RECIPES-->
 	<!-- RECIPES-->
 	<!-- RECIPES-->
