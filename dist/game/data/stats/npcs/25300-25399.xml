@@ -1243,7 +1243,7 @@
 			<height normal="30"/>
 		</collision>
 	</npc>
-	<npc id="25325" level="70" type="RaidBoss" name="Flame of Splendor Barakiel" title="Raid Boss">
+	<npc id="25325" level="78" type="RaidBoss" name="Flame of Splendor Barakiel" title="Raid Boss">
 		<parameters>
 			<minions name="Privates">
 				<npc id="25326" count="1" respawnTime="360" weightPoint="1"/> <!-- Barakiel's Disciple -->
@@ -1317,7 +1317,7 @@
 			<height normal="30" grown="36.5"/>
 		</collision>
 	</npc>
-	<npc id="25326" level="69" type="Monster" name="Barakiel's Disciple" title="Raid Fighter">
+	<npc id="25326" level="78" type="Monster" name="Barakiel's Disciple" title="Raid Fighter">
 		<parameters>
 			<skill name="PhysicalSpecial_a" id="4724" level="6"/> <!-- Stun -->
 		</parameters>
@@ -1355,7 +1355,7 @@
 			<height normal="38.5" grown="46.5"/>
 		</collision>
 	</npc>
-	<npc id="25327" level="69" type="Monster" name="Barakiel's Acolyte" title="Raid Fighter">
+	<npc id="25327" level="78" type="Monster" name="Barakiel's Acolyte" title="Raid Fighter">
 		<race>DIVINE</race>
 		<sex>MALE</sex>
 		<equipment rhand="6718"/> <!-- rhand: Monster Only(Einhasad Shaman) -->
