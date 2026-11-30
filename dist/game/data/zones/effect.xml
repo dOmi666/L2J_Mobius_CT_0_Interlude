@@ -2126,7 +2126,7 @@
 		<node X="26324" Y="-15704" />
 	</zone>
 	<zone name="Queen Ant Curse Zone" type="EffectZone" shape="NPoly" minZ="-5947" maxZ="-5547"> <!-- Custom -->
-		<stat name="affectedLvlMin" val="50" />
+		<stat name="affectedLvlMin" val="100" />
 		<stat name="chance" val="100" />
 		<stat name="initialDelay" val="2000" />
 		<stat name="reuse" val="6000" />

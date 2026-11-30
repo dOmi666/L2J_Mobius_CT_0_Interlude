@@ -357,8 +357,8 @@
 	</skill>
 	<skill id="4215" levels="1" name="Raid Curse">
 		<!-- You have been cursed by a Guardian Spirit. No magic or physical skills can be used at this time. This curse befalls those who attempt to challenge a raid boss who is 9 or more levels below their own. Although irreversible, this state is temporary. -->
-		<set name="abnormalLevel" val="99" />
-		<set name="abnormalTime" val="3600" />
+		<set name="abnormalLevel" val="1" />
+		<set name="abnormalTime" val="1" />
 		<set name="abnormalType" val="SILENCE_ALL" />
 		<set name="abnormalVisualEffect" val="SILENCE" />
 		<set name="canBeDispeled" val="false" />
@@ -371,8 +371,7 @@
 		<set name="power" val="100" />
 		<set name="targetType" val="ONE" />
 		<for>
-			<effect name="Mute" />
-			<effect name="PhysicalMute" />
+			<mul stat="mAtk" val="0.99" />
 		</for>
 	</skill>
 	<skill id="4216" levels="1" name="Scatter Enemy">

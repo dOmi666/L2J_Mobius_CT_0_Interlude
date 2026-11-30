@@ -103,14 +103,12 @@
 	</skill>
 	<skill id="4515" levels="1" name="Raid Curse">
 		<!-- The curse of the Raid Boss guardian spirit temporarily petrifies the target, immobilizing it like a stone. This curse cannot be undone and is cast when trying to slay a raid monster whose is 9 or more levels below that of the attacker. -->
-		<set name="abnormalLevel" val="99" />
-		<set name="abnormalTime" val="120" />
-		<set name="abnormalType" val="TURN_STONE" />
-		<set name="abnormalVisualEffect" val="FLESH_STONE" />
+		<set name="abnormalLevel" val="1" />
+		<set name="abnormalTime" val="1" />
 		<set name="canBeDispeled" val="false" />
-		<set name="castRange" val="1500" />
+		<set name="castRange" val="1" />
 		<set name="effectPoint" val="-100" />
-		<set name="effectRange" val="2000" />
+		<set name="effectRange" val="2" />
 		<set name="icon" val="icon.skill4111" />
 		<set name="isDebuff" val="true" />
 		<set name="isMagic" val="1" /> <!-- Magic Skill -->
@@ -118,7 +116,6 @@
 		<set name="operateType" val="A2" />
 		<set name="targetType" val="ONE" />
 		<for>
-			<effect name="Petrification" />
 		</for>
 	</skill>
 	<skill id="4516" levels="1" name="Orfen Heal">
